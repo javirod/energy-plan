@@ -1,0 +1,30 @@
+Problem definition
+
+Tasks
+
+Solar energy
+Battery
+Grid
+Load 1, 1KW, Priority P1
+Load 2, 500W, P2
+Load 3, 300W, P3
+Load 4, 2KW, P6
+Load 5, 1KW, P4
+Load 6, 3KW, P7
+
+Total Solar plant: 5KW
+Total Battery: 8KWH
+
+Project:
+
+Create an API where you input Priorities for all the loads 1, 6, their Power ratings and store first itme.
+ 
+Now you will enter different parameters, You app will draw energy plan
+
+Create scenario of grid failures during the day and State of charger of the battery is varying
+
+Draw energy plans graphically
+
+Create scenario which where you make decision to put solar power to Grid or to battery or to load
+
+Create scenario that Grid is on and you want to schedule loads during the day to minimize energy bill
